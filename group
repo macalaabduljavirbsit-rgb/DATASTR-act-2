@@ -1,0 +1,22 @@
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       #include <iostream>
+using namespace std;
+
+    int main() { 
+    int hours, minutes, totalMinutes; 
+    
+    // Input from user
+    std::cout <<"Enter hours: ";
+    std::cin >> hours;
+    
+    std::cout << "Enter minutes: ";
+    std::cin >> minutes;
+    
+    // Convert to total minutes     
+    totalMinutes = (hours * 60) + minutes;
+    
+    // Output result
+    std::cout << "Total minutes = " << totalMinutes   << std::endl;
+    
+    return 0; 
+        
+    }                                                                                                                                                                                                                                                                         
